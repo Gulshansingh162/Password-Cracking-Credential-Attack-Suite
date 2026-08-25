@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Password Cracking & Credential Attack Suite</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+
+        header {
+            background: #020617;
+            padding: 25px 50px;
+            border-bottom: 1px solid #334155;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            color: #94a3b8;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin-right: 25px;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: auto;
+            padding: 40px 25px;
+        }
+
+        .hero {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 30px;
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            margin-top: 0;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(250px, 1fr));
+
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 15px;
+            padding: 25px;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+        }
+
+        .card p {
+            color: #94a3b8;
+            line-height: 1.5;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 20px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 8px 15px;
+            background: #064e3b;
+            color: #34d399;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Password Cracking & Credential Attack Suite</h1>
+
+    <p>
+        Controlled Cybersecurity Training Laboratory
+    </p>
+
+    <nav>
+
+        <a href="/">Dashboard</a>
+
+        <a href="/password">Password Analyzer</a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <section class="hero">
+
+        <h2>Security Testing Laboratory</h2>
+
+        <p>
+            A controlled environment for studying password
+            security, offline hash testing, credential attack
+            simulations, and authentication defenses.
+        </p>
+
+        <div class="status">
+            ● System Online
+        </div>
+
+    </section>
+
+
+    <section class="cards">
+
+        <div class="card">
+
+            <h3>Password Analyzer</h3>
+
+            <p>
+                Analyze password length, complexity,
+                estimated entropy, and security recommendations.
+            </p>
+
+            <a class="button" href="/password">
+                Open Analyzer
+            </a>
+
+        </div>
+
+
+       <div class="card">
+
+    <h3>Offline Hash Lab</h3>
+
+    <p>
+        Generate Argon2id laboratory hashes and test
+        controlled candidate passwords offline.
+    </p>
+
+    <a class="button" href="/hash-lab">
+        Open Hash Lab
+    </a>
+
+</div>
+
+
+        <div class="card">
+
+    <h3>
+        Credential Attack Simulation
+    </h3>
+
+    <p>
+        Simulate credential attempts against
+        local laboratory accounts and analyze
+        successful and failed authentication events.
+    </p>
+
+    <a
+        class="button"
+        href="/credential-lab"
+    >
+        Open Credential Lab
+    </a>
+
+</div>
+
+
+        <div class="card">
+
+    <h3>
+        Attack Detection
+    </h3>
+
+    <p>
+        Monitor repeated authentication failures
+        and identify suspicious activity.
+    </p>
+
+    <a href="/attack-detection" class="button">
+        Open Attack Detection
+    </a>
+
+</div>
+
+    </section>
+
+</main>
+
+</body>
+
+</html>
